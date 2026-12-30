@@ -1,4 +1,4 @@
-<img width="1293" height="872" alt="image" src="https://github.com/user-attachments/assets/cd61aa68-1888-480d-b771-3ef12428c005" />
+<img width="1917" height="1071" alt="image" src="https://github.com/user-attachments/assets/7d70e516-0b73-4e3a-b56d-687f3efd1a93" /><img width="1293" height="872" alt="image" src="https://github.com/user-attachments/assets/cd61aa68-1888-480d-b771-3ef12428c005" />
 
 Bài này bắt ta phải mua cái áo với giá ngoài giá đã lên kệ
 
@@ -39,3 +39,23 @@ Hình như làm ngược lại :)))
 ------------------------------
 
 <img width="1916" height="990" alt="image" src="https://github.com/user-attachments/assets/14aa861f-0d43-40cd-8c67-4597366b1b7f" />
+
+Vào target tìm đến mục Discover content 
+
+<img width="1912" height="962" alt="Screenshot 2026-12-30 105745" src="https://github.com/user-attachments/assets/f521dc1e-ea99-48e0-8be0-11521572f408" />
+
+Ở site /admin mình không vào được mà chỉ có user DontWannaCry
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/8a100290-9fd0-4024-9d9c-e3f30ab01a31" />
+
+Vào mục đăng kí với tên user DontWannaCry
+
+<img width="1917" height="1036" alt="image" src="https://github.com/user-attachments/assets/4b6679a1-aee3-40b7-a0cb-1977df7bd058" />
+
+<img width="1917" height="965" alt="image" src="https://github.com/user-attachments/assets/03448b5b-e7de-4670-8e87-75773b68e423" />
+
+Sau khi tôi update email với đuôi là @dontwannacry.com để hệ thống xác nhận làm việc cho dontwannacry thì nó đã hiện admin panel, xóa carlos là xong
+
+<img width="1917" height="1071" alt="image" src="https://github.com/user-attachments/assets/7b8a15b5-b53e-42a8-8163-65d2fc310bf7" />
+
+<img width="1917" height="1028" alt="image" src="https://github.com/user-attachments/assets/1e140b25-61ed-46bc-a68f-3a6d07e87193" />
