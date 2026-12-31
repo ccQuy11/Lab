@@ -1,4 +1,4 @@
-<img width="1917" height="1071" alt="image" src="https://github.com/user-attachments/assets/7d70e516-0b73-4e3a-b56d-687f3efd1a93" /><img width="1293" height="872" alt="image" src="https://github.com/user-attachments/assets/cd61aa68-1888-480d-b771-3ef12428c005" />
+<img width="1881" height="1015" alt="image" src="https://github.com/user-attachments/assets/3c46ba0c-2a96-4360-9d5a-e0996dfcbf2e" /><img width="1917" height="1071" alt="image" src="https://github.com/user-attachments/assets/7d70e516-0b73-4e3a-b56d-687f3efd1a93" /><img width="1293" height="872" alt="image" src="https://github.com/user-attachments/assets/cd61aa68-1888-480d-b771-3ef12428c005" />
 
 Bài này bắt ta phải mua cái áo với giá ngoài giá đã lên kệ
 
@@ -122,3 +122,176 @@ Không quét ra gì nên tôi đăng kí thử 1 tài khoản xem thế nào
 
 Khá bựa sau khi đăng kí xong là log in thì nó báo tôi là sai user hoặc mật khẩu dù tôi nhập đúng
 
+Sau 1 lúc nghịch tôi nhận ra trang web chấp nhận email với chuỗi dài với đuôi `@dontwannacry`, từ đó có thể leo quyền admin
+
+<img width="1917" height="1077" alt="Screenshot 2026-12-31 101147" src="https://github.com/user-attachments/assets/7dcfbab4-b7ab-419e-9443-c4492e2678c9" />
+
+<img width="1917" height="1041" alt="Screenshot 2026-12-31 105340" src="https://github.com/user-attachments/assets/e615d360-87bd-4abb-8c77-a0c1ca90da58" />
+
+Chắc cần lưu ý là chỉ có đuôi  `@dontwannacry` nên cần thêm chuỗi dài để tránh đuôi email của exploit
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-31 105556" src="https://github.com/user-attachments/assets/061332bb-190a-48e5-922d-35c56a670248" />
+
+---------------------------------------
+
+<img width="1312" height="807" alt="image" src="https://github.com/user-attachments/assets/5897f859-a79d-4d79-82ba-a6be14976364" />
+
+Ngồi 1 lúc tôi nhận ra có thể thay đổi mật khẩu admin mặc dù user hiện tại đang là wiener
+
+<img width="1917" height="1051" alt="image" src="https://github.com/user-attachments/assets/9d4f0f38-56fc-464e-8dee-d00242025084" />
+
+Đổi xong thì user sẽ đổi luôn là admin, cái này tôi không hiểu là thế nào. Lúc này tôi nghĩ nếu xóa cái phần current passwd đi thì sao
+
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/d47271b9-4f9f-4e43-9e75-fd03f4ca05e8" />
+
+Giờ đăng nhập bằng pass mới là xong 
+
+<img width="1917" height="1041" alt="image" src="https://github.com/user-attachments/assets/95909091-05b7-410c-8c71-fc6f1d34f330" />
+
+------------------------------------------
+
+<img width="1916" height="1007" alt="image" src="https://github.com/user-attachments/assets/67079f48-d1b6-4c7d-a38d-8aa9d05ef9b2" />
+
+Ở bài này tôi không thể mua được cái áo với thẻ 100 đô, ngó qua mua các vật phẩm khác tôi đến ý đến req `/cart/checkout`. Req này được chuyển hướng đến `/cart/order-confirmation?order-confirmed=true` dùng để xác nhận vật phẩm đã mua và trừ tiền, tôi tự hỏi nó có thể dùng lại được không 
+
+<img width="1917" height="988" alt="image" src="https://github.com/user-attachments/assets/12499902-a07a-4add-8e51-552d89f0ea18" />
+
+<img width="1917" height="1051" alt="image" src="https://github.com/user-attachments/assets/8e2cb643-df03-46a1-b6ca-02f9c051187d" />
+
+Test lại với vật phẩm khác 
+
+<img width="1917" height="1006" alt="image" src="https://github.com/user-attachments/assets/a7d5393a-4bfe-49fb-a79a-df644b251b85" />
+
+<img width="1917" height="1018" alt="image" src="https://github.com/user-attachments/assets/b99046b1-aff0-479a-8a0a-97e0efdd608f" />
+
+Xác định được việc có thể mua hàng miễn phí.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f945f8fe-f481-4597-b1b4-fd17fed522c8" />
+
+--------------------------------
+
+<img width="1881" height="1015" alt="image" src="https://github.com/user-attachments/assets/9e9e7183-45ed-4e30-9e09-31e463b985b8" />
+
+Trang này có 1 site là /role-selector với 2 role cho user là user và content. 
+
+<img width="1917" height="1036" alt="image" src="https://github.com/user-attachments/assets/6251355e-7b52-4bb7-b4ee-80c595f957c7" />
+
+Thử thay đổi thành admin xem 
+
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/7f15b386-06e9-4c4e-afc3-e034e29409eb" />
+
+Cái này chắc là khi đăng nhập xong nó cho lựa chọn còn khi lựa chọn xong thay đổi trong Repeat không được nữa 
+
+<img width="1892" height="1067" alt="image" src="https://github.com/user-attachments/assets/9cd2826c-747a-493b-acb9-38f2e0b47f96" />
+
+Ngồi loay hoay 1 lúc tôi có đọc được gợi ý rằng drop site `role-selector` và vào luôn site của bài lab thì sẽ vào được với role của admin. Nghe khá hài nhưng tôi nghĩ server mặc định ai cũng là admin khi đăng nhập vào và `/role-selector` được lập ra để phân quyền hoặc làm gì đó
+
+<img width="1917" height="1030" alt="image" src="https://github.com/user-attachments/assets/27db51a4-f6cd-46fd-8fad-ff3140d82dcc" />
+
+---------------------------------------------------
+
+<img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/6f3ee998-32fa-46f3-a46c-5ac28c6aae51" />
+
+Kéo xuống cuối có dòng mời gọi đăng kí mail để lấy mã giảm giá, đăng kí xong thì có 1 voucher hiện ra
+
+<img width="1917" height="1010" alt="image" src="https://github.com/user-attachments/assets/7930a32c-584a-4229-aef4-f1ee087ed906" />
+
+Đăng kí thì được giảm 3 đô :)))
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/9dd6b476-7f5b-4277-a70f-9249fbe24b13" />
+
+Sau khi mua Gift Card thì được 1 cái code gì đó. Nhập vào thì được 10 đô thì phải 
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/94f8279c-7aca-4bfd-9525-54fc59b42d8f" />
+
+TÔi lặp lại 1 lần nữa nhập mã giảm giá, mua gift card thì bất ngờ là coupon vẫn dùng được, lúc này tôi nhận ra rằng có thể dùng vòng lặp này để in thêm tiền ra đến khi đủ tiền mua áo thì thôi 
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/21c0a728-310b-4d94-99cd-90018a474c9f" />
+
+Làm tay thì hơi lâu nên tôi có đi tìm cách để tự động thì có được gợi ý bằng dùng Macro. 
+
+<img width="1473" height="911" alt="image" src="https://github.com/user-attachments/assets/a6f8e971-cf5f-41ee-979c-31e787802cce" />
+
+<img width="1387" height="880" alt="image" src="https://github.com/user-attachments/assets/ffaa8ba3-e376-4d21-96fa-7bf04f94d4f7" />
+
+<img width="1423" height="868" alt="image" src="https://github.com/user-attachments/assets/93a661a7-1627-4de5-8d21-9ddab1f13a92" />
+
+Ctrl + Click để chọn nhiều record 
+
+  - Bước 1. Vào Setting -> Session -> Macro. Chọn request `GET /cart/order-confirmation?order-confirmed=true`, chọn configure item, đặt tên code cần note lại là gift-card và đánh dấu code cần lấy.
+
+<img width="1917" height="1053" alt="image" src="https://github.com/user-attachments/assets/e8728c00-9914-4776-8fff-2c05cf221b44" />
+
+  - Bước 2. Chọn request POST /gift-card, chọn Configure item, Sửa thành tính năng derived from the prior response (response 4) trong mục Parameter handling của từ khóa gift-card.
+
+<img width="850" height="777" alt="image" src="https://github.com/user-attachments/assets/3b3f2ec1-24ff-4d43-8b50-c6465cb5c8df" />
+
+  -  Bước 3. Test lại macro kiểm tra kết quả chính xác.
+
+<img width="1196" height="842" alt="image" src="https://github.com/user-attachments/assets/a6c449eb-766a-42bf-a8a4-d37e72336deb" />
+
+Không hiểu sao tôi cấu hình đúng nhưng máy luôn bắn trả cái gift lúc đầu, chắc phần này bỏ vậy
+
+  - Bước 4. Thực hiện tấn công qua tính năng Burp Intruder với Null payload.
+
+<img width="1917" height="980" alt="image" src="https://github.com/user-attachments/assets/d8f0cd80-3907-4eb3-8e96-be9454516418" />
+
+Xong thì đủ tiền mua áo
+
+--------------------
+
+<img width="1738" height="795" alt="image" src="https://github.com/user-attachments/assets/66b62c97-0585-4fa4-8f3d-79b1a2cd4023" />
+
+Bài này thì có nút giữ log in
+
+<img width="1917" height="1056" alt="image" src="https://github.com/user-attachments/assets/254d8ae0-8085-4900-b824-0b671ed0f2ce" />
+
+Cái này xác nhận tính năng ghi nhớ đăng nhập của người dùng thông qua cookie stay-logged-in
+
+<img width="1717" height="588" alt="image" src="https://github.com/user-attachments/assets/0881dd3e-194a-4092-b48f-5d2af4a251db" />
+
+Lúc này tôi không biết đấy là dạng encode nào 
+
+Quan sát src code tôi thấy trường email không có type nên vào 1 blog comment với định dạng sai email tôi nhận được 1 notification
+
+<img width="1917" height="1031" alt="image" src="https://github.com/user-attachments/assets/8cfb5eb2-8ebf-4eb0-afb3-ba789d0b0f7b" />
+
+<img width="1917" height="1060" alt="image" src="https://github.com/user-attachments/assets/41247088-217e-46f3-9078-e479c0bda022" />
+
+Tôi so sánh Req có chứa Noti và không chứa thì chỉ có sự khác biệt là bên không chứa sẽ không có thông báo lỗi 
+
+<img width="1711" height="702" alt="image" src="https://github.com/user-attachments/assets/26351fbb-2ade-4465-878e-0e527b9e3219" />
+
+<img width="1848" height="682" alt="image" src="https://github.com/user-attachments/assets/f56b3b2c-01de-481d-9412-2650d1595a1e" />
+
+Từ đây suy ra dòng thông báo lỗi xuất hiện dựa vào cookie `notification` chính là mã hóa của thông báo `Invalid email address: 13131  `. Và dòng thông báo trả về cho người dùng chính là giá trị sau khi giải mã cookie `notification`
+
+Dự đoán trang web sử dụng cùng một kiểu mã hóa trong các cookie `stay-logged-in` và `notification`. Để kiểm tra, ta có thể thay giá trị của `notification` bằng `stay-logged-in` . Khi đó thông báo trong phản hồi sẽ chính là kết quả sau khi giải mã giá trị `stay-looged-in`. Res tại trang comment blog đóng vai trò như một máy giải mã
+
+<img width="1741" height="652" alt="image" src="https://github.com/user-attachments/assets/c00a90f9-a47b-4580-96ba-9f7c71c8d63b" />
+
+Format cookie thể hiện tính năng `stay-logged-in` là `username:timestamp`
+
+Như vậy nếu ta có thể encode giá trị của `administrator:timestamp` thì có thể giả mạo tài khoản admin
+
+Tuy nhiên, tôi không biết cơ chế mã hóa nên cần mã hóa gián tiếp chuỗi `administrator:timestamp`, lựa chọn timestamp giống với tài khoản wiener vừa đăng nhập, nên tôi cần mã hóa chuỗi `administrator:1798707805029`. Chú ý trường email đóng vai trò như một bộ máy mã hóa, nhập giá trị `administrator:1798707805029` tôi thu được cookie `notification` mới cùng thông báo mới `Invalid email address: administrator:1798707805029`
+
+<img width="1917" height="1011" alt="image" src="https://github.com/user-attachments/assets/a6f4b3d4-a5a1-4cc2-98fa-08c45a4c41f9" />
+
+Giờ vấn đề cần đưa thông báo `Invalid email address: administrator:1798707805029` về thông báo định dạng mong muốn `Invalid email address: administrator:1798707805029`. Xóa thử kí tự đầu của cookie notification nhận được thông báo 
+
+<img width="1917" height="1033" alt="image" src="https://github.com/user-attachments/assets/9408b225-a6fd-4e93-9b5d-a1b7261f4d39" />
+
+Vậy tôi có thể thao tác xóa các bits. Dùng tính năng Decoder của Burp, đầu tiên decode URL, tiếp theo decode Base64 để dạng hex thu được
+
+<img width="1768" height="946" alt="image" src="https://github.com/user-attachments/assets/e0a0ad82-5646-4571-93de-bc677a68b196" />
+
+Xóa thử bit đầu tiên, mã hóa trở lại theo quy trình trên, thay trở lại giá trị `notification`, nhận được thông báo:
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/41dbddcc-87fb-4c16-911c-ea4eb9e64d5a" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/09201af8-130a-4c44-bce9-183cade547a0" />
+
+Ta được phép tăng hoặc giảm một bội số của 16 bits, với 16 bits vừa xóa thì chuỗi thông báo từ `Invalid email address: administrator:1798707805029` thành `administrator:1798707805029`, nếu xóa thêm 16 bits nữa sẽ được 
+
+`73gGD1KZAyAxYtZFIq2KJTi6548ni82LPx%2bItVu5bd2FeYb1Uav6uhjT6B0yu7rQoLgMT50dVbnWA09NteOPGg%3d%3d`
