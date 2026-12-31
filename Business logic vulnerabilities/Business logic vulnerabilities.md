@@ -294,4 +294,32 @@ Xóa thử bit đầu tiên, mã hóa trở lại theo quy trình trên, thay tr
 
 Ta được phép tăng hoặc giảm một bội số của 16 bits, với 16 bits vừa xóa thì chuỗi thông báo từ `Invalid email address: administrator:1798707805029` thành `administrator:1798707805029`, nếu xóa thêm 16 bits nữa sẽ được 
 
-`73gGD1KZAyAxYtZFIq2KJTi6548ni82LPx%2bItVu5bd2FeYb1Uav6uhjT6B0yu7rQoLgMT50dVbnWA09NteOPGg%3d%3d`
+`Ju27LQCKFcOxC33fOiB7c3Qln8QQ3fmfBAWzb9RI3TmQq9yf9EEOCli6RJaJKLH%2foUsduvDi0cH8BT4SWXsfng%3d%3d`
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/434500fc-e5b5-416d-adf7-484c8861f6b4" />
+
+Ở đây tôi xóa 23 byte tương đương 23 kí tự đầu, chỉ để lại dòng `administrator:1798707805029`
+
+<img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/fd24d889-21b5-4cae-9b16-e64e3afde95e" />
+
+Tiếp đó tôi encode lần lượt là base64 và URL
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/84874604-040f-47ac-976c-8d730809849d" />
+
+<img width="1917" height="1021" alt="image" src="https://github.com/user-attachments/assets/b146aae8-6034-4b7e-b004-3bd755b491af" />
+
+Này vẫn không đủ Input nên cần phải thêm lượng kí tự để bù vào số lượng đã. Ngồi dò 1 lúc thì tôi thấy 9 kí tự là đủ 
+
+`123456789administrator:1798707805029`
+
+Làm như cũ nhưng ở đây tôi xóa 32 byte do chỉ được xóa trong bội số của 16 byte
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d28f87cd-254b-4118-a627-2ef698c7dd29" />
+
+<img width="1917" height="1048" alt="image" src="https://github.com/user-attachments/assets/c3fdd7f3-fbd6-474e-9b5c-0b22ff1ea33a" />
+
+Giờ thay cái cookie này vào giá trị cookie `stay-logged-in` nhưng cần xóa session đi do đấy vẫn là session của wiener
+
+<img width="1917" height="986" alt="image" src="https://github.com/user-attachments/assets/a0ea0179-e641-40f0-993d-c6c5febdc452" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/fb458cdb-1ed0-4d47-acbf-529464a38e50" />
